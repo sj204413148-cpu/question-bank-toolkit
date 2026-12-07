@@ -1,0 +1,2 @@
+{"subject": "示例科目", "batch": "示例批次", "prompt": "下列哪项属于宏观经济学的研究对象？", "material": "", "options": ["单个企业的定价", "国民收入决定", "消费者的偏好", "厂商的生产函数"], "answer": "国民收入决定", "answer_index": 1, "analysis": "宏观经济学研究国民经济总体运行。"}
+{"subject": "示例科目", "batch": "示例批次", "prompt": "简述边际效用递减规律。", "material": "", "options": [], "answer": "在其他条件不变时，连续消费同一种商品，单位商品带来的效用增量递减。", "answer_index": -1, "analysis": ""}
